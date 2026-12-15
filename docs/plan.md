@@ -357,6 +357,19 @@ The repository carries [three project-local skills](skills.md), including source
 
 ### Implementation progress
 
+- Code readability tooling: add Prettier with an 80-character preferred line
+  width and two-space indentation, plus format/check scripts and ESLint's fix
+  command. Existing Next.js/TypeScript lint rules stay enabled; the Prettier
+  compatibility config disables conflicting formatting rules. Format application
+  code, library functions, tests, and configuration so the implementation is easier
+  to study and extend. Data flow and business rules are unchanged. Data snapshots,
+  artwork, and documentation are excluded to avoid unrelated generated-file churn.
+  Tradeoff: Prettier chooses line breaks automatically; long strings can still
+  exceed the preferred width. Validation: formatting check and ESLint fix command
+  pass, all 112 existing tests pass, and the production build passes. The first
+  sandboxed build compiled but failed to parse the TypeScript configuration;
+  rerunning outside the sandbox completed TypeScript and static generation.
+
 **Review:** pass at `7dd23f8`; no actionable implementation defects found. The independent check covered the original requests, all 31 criteria, rule-test sensitivity, capture-size comparisons, and isolated browser interactions.
 
 **Fix pass:** done — no application changes required. Review outcomes and additional compatibility verification are recorded below.

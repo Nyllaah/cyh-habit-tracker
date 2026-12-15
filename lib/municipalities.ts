@@ -4,11 +4,19 @@ import { placeCountry } from "./countries.ts";
 import { distanceMeters, regionCode, type Place } from "./places.ts";
 
 function municipalityKey(name: string, state: string): string {
-  return `${state}|${name}`.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^\p{L}\p{N}|]/gu, "");
+  return `${state}|${name}`
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}|]/gu, "");
 }
 
 function nameIndex(states: Record<string, string[]>): Set<string> {
-  return new Set(Object.entries(states).flatMap(([state, names]) => names.map((name) => municipalityKey(name, state))));
+  return new Set(
+    Object.entries(states).flatMap(([state, names]) =>
+      names.map((name) => municipalityKey(name, state)),
+    ),
+  );
 }
 
 const brazilianMunicipalities = nameIndex(brazil.municipalitiesByState);
@@ -30,5 +38,9 @@ export function isMunicipality(place: Place): boolean {
   if (!references) return true;
   // Same-state names can describe both a municipality and an unrelated CDP.
   // Prefer the nearest Census reference; municipal entries win exact ties.
-  return references.reduce((nearest, candidate) => distanceMeters(place, candidate) < distanceMeters(place, nearest) ? candidate : nearest).municipality;
+  return references.reduce((nearest, candidate) =>
+    distanceMeters(place, candidate) < distanceMeters(place, nearest)
+      ? candidate
+      : nearest,
+  ).municipality;
 }

@@ -47,6 +47,11 @@ permission and a secure context (localhost works).
 The demo uses a fixed November 22, 2026 sample day, with August–November activity from a completed Brazil journey, three days on a past Washington route, and a route-specific on-demand health reading. Lifetime distance and both history views use those same records. Refreshing resets local state. Native health access,
 persistence, authentication, and payments are outside the current implementation.
 
+Use `npm run format` to format source code with Prettier (80-character preferred
+line width), `npm run format:check` to check formatting, and `npm run lint:fix`
+to apply available ESLint fixes. Data snapshots, artwork, and documentation are
+excluded from automatic formatting.
+
 Run `npm test`, `npm run lint`, and `npm run build` for verification. The complete
 requirements, decisions, implementation notes, and validation are in [the feature
 plan](docs/plan.md). Original SVG artwork and design studies are documented in the

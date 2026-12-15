@@ -4,10 +4,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -46.6333824,
-            -23.5506507
-          ]
+          "coordinates": [-46.6333824, -23.5506507]
         },
         "properties": {
           "name": "São Paulo",
@@ -23,10 +20,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -54.936466,
-            -28.0225895
-          ]
+          "coordinates": [-54.936466, -28.0225895]
         },
         "properties": {
           "name": "São Paulo das Missões",
@@ -46,10 +40,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.9243896,
-            -15.8002187
-          ]
+          "coordinates": [-47.9243896, -15.8002187]
         },
         "properties": {
           "name": "Sudoeste e Octogonal",
@@ -65,10 +56,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.9374426,
-            -15.7907819
-          ]
+          "coordinates": [-47.9374426, -15.7907819]
         },
         "properties": {
           "name": "Cruzeiro",
@@ -84,10 +72,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.9764907,
-            -16.0686394
-          ]
+          "coordinates": [-47.9764907, -16.0686394]
         },
         "properties": {
           "name": "Valparaíso de Goiás",
@@ -103,10 +88,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.3301212,
-            -15.5492443
-          ]
+          "coordinates": [-47.3301212, -15.5492443]
         },
         "properties": {
           "name": "Formosa",
@@ -126,10 +108,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.3301212,
-            -15.5492443
-          ]
+          "coordinates": [-47.3301212, -15.5492443]
         },
         "properties": {
           "name": "Formosa",
@@ -145,10 +124,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.6089024,
-            -15.4571536
-          ]
+          "coordinates": [-47.6089024, -15.4571536]
         },
         "properties": {
           "name": "Planaltina",
@@ -164,10 +140,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.6555703,
-            -15.6181947
-          ]
+          "coordinates": [-47.6555703, -15.6181947]
         },
         "properties": {
           "name": "Planaltina",
@@ -183,10 +156,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.0906,
-            -16.0297
-          ]
+          "coordinates": [-47.0906, -16.0297]
         },
         "properties": {
           "name": "Cabeceira Grande",
@@ -202,10 +172,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -47.7824312,
-            -14.9803368
-          ]
+          "coordinates": [-47.7824312, -14.9803368]
         },
         "properties": {
           "name": "Água Fria de Goiás",
@@ -225,10 +192,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -77.0363849,
-            38.8950982
-          ]
+          "coordinates": [-77.0363849, 38.8950982]
         },
         "properties": {
           "name": "Washington",
@@ -244,10 +208,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -77.0841585,
-            38.8903961
-          ]
+          "coordinates": [-77.0841585, 38.8903961]
         },
         "properties": {
           "name": "Arlington",
@@ -263,10 +224,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -76.9596981,
-            38.9364848
-          ]
+          "coordinates": [-76.9596981, 38.9364848]
         },
         "properties": {
           "name": "Mount Rainier",
@@ -282,10 +240,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -77.0470229,
-            38.8051095
-          ]
+          "coordinates": [-77.0470229, 38.8051095]
         },
         "properties": {
           "name": "Alexandria",
@@ -305,10 +260,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -43.2093727,
-            -22.9110137
-          ]
+          "coordinates": [-43.2093727, -22.9110137]
         },
         "properties": {
           "name": "Rio de Janeiro",
@@ -328,10 +280,7 @@
       {
         "geometry": {
           "type": "Point",
-          "coordinates": [
-            -104.984862,
-            39.7392364
-          ]
+          "coordinates": [-104.984862, 39.7392364]
         },
         "properties": {
           "name": "Denver",

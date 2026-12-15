@@ -4,7 +4,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Your journey — Walk + run",
-  description: "Turn everyday walking and running into a journey through real places.",
+  description:
+    "Turn everyday walking and running into a journey through real places.",
 };
 
 export const viewport: Viewport = {
@@ -14,6 +15,14 @@ export const viewport: Viewport = {
   themeColor: "#f5f8f7",
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return <html lang="en"><body>{children}</body></html>;
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
 }
